@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Job Applicant"
+  short_description: "Find LinkedIn roles and track applications in Sheets"
+  default_prompt: "Use $linkedin-postulaciones to check my setup and review my CVs without applying."
